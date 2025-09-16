@@ -79,8 +79,6 @@ app.post("/weatherData", async (req, res) => {
           currentDescription = weatherResponse.data.weather[0].description;
           currentIcon = weatherResponse.data.weather[0].icon;
 
-
-          //add
           currentSunrise = new Date((forecastResponse.data.current.sunrise) * 1000).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'});
           currentSunset = new Date((forecastResponse.data.current.sunset) * 1000).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'});
           currentWind = forecastResponse.data.current.wind_speed;
